@@ -29,16 +29,9 @@ python ml_readiness.py
 ╔══════════════════════════════════════════════════╗
 ML READINESS REPORT — K.GOUTHAMI
 ╠══════════════════════════════════════════════════╣
-
-Age : 20  
- Status : READY FOR ML [🔥]
-
-╠══════════════════════════════════════════════════╣
-TOTAL SCORE : 98/100 (98%)
-╠══════════════════════════════════════════════════╣
-VERDICT
-╠══════════════════════════════════════════════════╣
-You're well prepared. Jump into Phase 1 now!
+Status : ALMOST THERE [💪]
+TOTAL : 67/100
+VERDICT : Strong foundation. Fill a few gaps and you're set.
 ╚══════════════════════════════════════════════════╝
 
 '''
